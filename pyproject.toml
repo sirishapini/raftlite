@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raftlite"
+version = "0.1.0"
+description = "Deterministic Raft consensus simulator in pure Python (stdlib only): leader election, log replication, partitions, crash/restart, safety-invariant checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sirisha Pinisetti" }]
+keywords = ["raft", "consensus", "distributed-systems", "simulation"]
+
+[project.scripts]
+raftlite = "raftlite.cli:main"
+
+[tool.setuptools]
+packages = ["raftlite"]
